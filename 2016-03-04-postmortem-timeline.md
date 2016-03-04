@@ -13,7 +13,7 @@ ALL TIMES IN PST
 * 1228 Diego Lapiduz announces everything is patched at the server layer: https://18f.slack.com/archives/cloud-gov-ops/p1455827280000451 - but still need a patch for rootfs used in CF droplets
 
 ### 22 Feb ###
-* 1136 CF231 Released with new rootfs on github: https://18f.slack.com/archives/cloud-gov-ops/p1456256195000840
+* 1136 CF231 Released with new rootfs on github, producing a failing build in staging: https://18f.slack.com/archives/cloud-gov-ops/p1456256195000840
 
 ### 24 Feb ###
 * 1253 CF231 deployed successfully to staging requiring multiple manifest changes: https://18f.slack.com/archives/cloud-gov-ops/p1456347194000956
