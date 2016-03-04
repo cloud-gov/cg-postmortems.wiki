@@ -20,4 +20,4 @@ ALL TIMES IN PST
 
 ### 25 Feb ###
 * 0832 CF231 deployed to production: https://18f.slack.com/archives/cloud-gov-ops/p1456421572001139
-
+* 1145 Statuspage updated to announce that things were addressed
