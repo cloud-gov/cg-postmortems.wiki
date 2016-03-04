@@ -9,6 +9,7 @@ ALL TIMES IN PST
 * 1618 Adam Kendall announces CF stemcell 3196 has been released with the fix: https://18f.slack.com/archives/cloud-gov-ops/p1455754703000361 - but we need to rate for new release
 
 ### 18 Feb ###
+* 0606 Determined that Concourse was not actually updating the stemcells properly
 * 1150 New stemcell release deployed to prod CF vms: https://18f.slack.com/archives/cloud-gov-ops/p1455825048000440
 * 1228 Diego Lapiduz announces everything is patched at the server layer: https://18f.slack.com/archives/cloud-gov-ops/p1455827280000451 - but still need a patch for rootfs used in CF droplets
 
