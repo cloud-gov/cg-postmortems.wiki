@@ -1,24 +1,8 @@
 ALL TIMES IN PST
 
-### 16 Feb ###
-* 1310 Eric Mill pastes Ars Technica article into #cybersec on slack: https://18f.slack.com/archives/cybersec/p1455657046000026 http://arstechnica.com/security/2016/02/extremely-severe-bug-leaves-dizzying-number-of-apps-and-devices-vulnerable/
-* 1406 Bret posts it into #cloud-gov-ops
-* 1413 Bret posts Ubuntu vulnerability alert into #cloud-gov-ops and starts clock https://18f.slack.com/archives/cloud-gov-ops/p1455667989000114 http://www.ubuntu.com/usn/usn-2900-1/
-
-### 17 Feb ###
-* 1618 Adam Kendall announces CF stemcell 3196 has been released with the fix: https://18f.slack.com/archives/cloud-gov-ops/p1455754703000361 - but we need to rate for new release
-
-### 18 Feb ###
-* 0606 Determined that Concourse was not actually updating the stemcells properly: https://18f.slack.com/archives/cloud-gov-ops/p1455804363000385
-* 1150 New stemcell release deployed to prod CF vms: https://18f.slack.com/archives/cloud-gov-ops/p1455825048000440
-* 1228 Diego Lapiduz announces everything is patched at the server layer: https://18f.slack.com/archives/cloud-gov-ops/p1455827280000451 - but still need a patch for rootfs used in CF droplets
-
-### 22 Feb ###
-* 1136 CF231 Released with new rootfs on github, producing a failing build in staging: https://18f.slack.com/archives/cloud-gov-ops/p1456256195000840
-
-### 24 Feb ###
-* 1253 CF231 deployed successfully to staging requiring multiple manifest changes: https://18f.slack.com/archives/cloud-gov-ops/p1456347194000956
-
-### 25 Feb ###
-* 0832 CF231 deployed to production: https://18f.slack.com/archives/cloud-gov-ops/p1456421572001139
-* 1145 Statuspage updated to announce that things were addressed
+### 8 March ###
+* PLACEHOLDER for security groups change
+* 1048 Josh Carp appears on #cloud-gov-support "hi @here: it looks like the fec apps in all of our spaces started throwing 502s on every request not long ago, but afaik nobody pushed code, changed configs, etc. has anything changed recently on cloud.gov that might be related?" https://18f.slack.com/archives/cloud-gov-support/p1457462910000937
+* 1057 Diego pushes a change to security groups that restores service to beta.fec.gov
+* 1106 Peter Karman appears on the channel to report alpha.my.usa.gov is also unavailable https://18f.slack.com/archives/cloud-gov-support/p1457464001001006
+* 1109 Yoz Grahame reports service is restored https://18f.slack.com/archives/cloud-gov-support/p1457464187001015
