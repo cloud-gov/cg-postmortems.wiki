@@ -12,5 +12,5 @@ ALL TIMES IN PST
 ### 9 March ###
 * 0748 Peter Karman reports that sending to Mandrill email services is not working https://18f.slack.com/archives/cloud-gov-support/p1457538520001203
 * 0753 Diego fixes by adding port to outbound security group https://18f.slack.com/archives/cloud-gov-support/p1457538799001212
-* 0755 Security group causing issues with API and runner communication (seen in ScreenHero between Diego, Steve, Adam)
+* 0755 Previous change to security group disrupted API and runner communication, causing all cloud.gov applications to be unavailable (seen in ScreenHero between Diego, Steve, Adam)
 * 0800 Security group rolled back completely to allow all traffic https://18f.slack.com/archives/cloud-gov-support/p1457539249001218
