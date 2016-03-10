@@ -1,5 +1,7 @@
 ALL TIMES IN PST
 
+Card from trello: https://trello.com/c/qYwxfy1v/223-set-outbound-rules-on-aws-security-groups
+
 ### 8 March ###
 * PLACEHOLDER for security groups change
 * 1048 Josh Carp appears on #cloud-gov-support "hi @here: it looks like the fec apps in all of our spaces started throwing 502s on every request not long ago, but afaik nobody pushed code, changed configs, etc. has anything changed recently on cloud.gov that might be related?" https://18f.slack.com/archives/cloud-gov-support/p1457462910000937
