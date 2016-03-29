@@ -1,1 +1,2 @@
-* All times EDT
+**ALL TIMES IN EDT**
+
