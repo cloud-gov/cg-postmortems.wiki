@@ -1,5 +1,9 @@
 Cloud.gov postmortems
 
+### 11 April 2016: logs.cloud.gov elasticsearch outage ###
+
+* [Timelime](https://github.com/18F/cg-postmortems/wiki/2016-04-11-logs.cloud.gov-elasticsearch-outage-timeline)
+
 ### 29 March 2016: API services degradation ###
 
 * [Timeline](https://github.com/18F/cg-postmortems/wiki/2016-03-29-API-server-degradation-postmortem-timeline)
