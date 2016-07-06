@@ -1,4 +1,6 @@
 Cloud.gov postmortems
+### 05 July 2016: logs.cloud.gov elasticsearch outage ###
+* [Timeline](https://github.com/18F/cg-postmortems/wiki/2016-07-05-logs.cloud.gov-outage-timeline)
 
 ### 03 June 2016: logs.cloud.gov elasticsearch outage ###
 
