@@ -24,3 +24,32 @@
 
 * Was there any alert? Yes, there was an alert from New Relic. It wasn't noticed in time to prevent the outage.
 * A deluge of alerts in PagerDuty, New Relic Server, and New Relic application **may** have included notice.
+
+# Why did this happen?
+- Alerts didn't gather enough attention.
+  - Too much volume with a lot of false positives
+    - Alerts were added in a hurry to comply
+    - Alerts are not tuned to avoid false positives
+      - No time
+        - We are allowed to have alerts in prod without tuning them
+  - Not everyone is signed up
+    - New team members are added to PagerDuty but not to the notification groups
+  - Alert happened after ET close
+    - We don't have an oncall schedule
+    - The main coverage is during ET hours
+  - Alerts only come through email
+    - People don't install the PagerDuty or New Relic app on their phone
+    - We stopped PagerDuty SMS because of volume
+  - Staging alerts look just like production alerts
+    - Because we never splitted the notification groups up
+  - Synthetics alerts only go to Diego
+    - Because Diego set it up for himself
+
+# What to do next
+- Tune alerts
+- Make sure that onboarding guide has adding users to both PagerDuty and PagerDuty notification group
+- Set up oncall schedule for business hours
+  - If its a false positive, tune the alert or file issue
+  - If its an actual incident, fix the issue or work with the team to fix it
+- Monitor more URLs (including internal apps) in synthetics and add `cloud-gov-support@gsa.gov` to the alerts
+- Change the notification group for staging
