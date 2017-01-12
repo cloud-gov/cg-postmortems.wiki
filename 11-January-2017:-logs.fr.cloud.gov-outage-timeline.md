@@ -20,6 +20,8 @@
 
 2017/01/11 16:00 EST - Joshua Carp used bosh to recreate both parsers which resolved the outage.
 
+2017/01/11 16:45 EST - Statuspage incident was closed after the redis queue was fully consumed and new logs were being indexed.
+
 # Observations
 
 Smoke tests correctly reported a problem with logsearch, but riemann did not alert providing conflicting information to operators.
