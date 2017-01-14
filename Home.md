@@ -6,6 +6,9 @@ Cloud.gov postmortems
 ### 11 January 2017: logs.fr.cloud.gov outage ###
 * [Timeline](https://github.com/18F/cg-postmortems/wiki/11-January-2017:-logs.fr.cloud.gov-outage-timeline)
 
+### 09 January 2017: GovCloud DNS outage ###
+* [Timeline](https://github.com/18F/cg-postmortems/wiki/09-January-2017:-govcloud-dns-outage-timeline)
+
 ### 07 November 2016: diego disk capacity outage ###
 * [Timeline](https://github.com/18F/cg-postmortems/wiki/2016-11-07-diego-disk-capacity-outage-timeline)
 
