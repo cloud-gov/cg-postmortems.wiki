@@ -1,5 +1,8 @@
 Cloud.gov postmortems
 
+### 13 January 2017: logs.fr.cloud.gov outage ###
+* [Timeline](https://github.com/18F/cg-postmortems/wiki/13-January-2017:-logs.fr.cloud.gov-outage-timeline)
+
 ### 11 January 2017: logs.fr.cloud.gov outage ###
 * [Timeline](https://github.com/18F/cg-postmortems/wiki/11-January-2017:-logs.fr.cloud.gov-outage-timeline)
 
