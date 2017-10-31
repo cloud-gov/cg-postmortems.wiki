@@ -1,5 +1,7 @@
 Cloud.gov postmortems
 
+After February, we started drafting timelines and postmortems in internal Google Docs before posting the public writeup [to Statuspage](https://cloudgov.statuspage.io).
+
 ### 24 February 2017: GovCloud DNS Outage ###
 * [Timeline](https://github.com/18F/cg-postmortems/wiki/2017-02-24-GovCloud-DNS-Outage)
 
